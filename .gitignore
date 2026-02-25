@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+models/*.pt
+models/*.pkl
+models/*.joblib
+models/*.npy
+*.log
+.DS_Store
+.env
+*.ipynb_checkpoints

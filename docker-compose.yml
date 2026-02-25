@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  api:
+    build: ./docker/api
+    container_name: hawk-aml-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    depends_on:
+      - kafka
+      - postgres
+
+  kafka:
+    image: bitnami/kafka:latest
+    container_name: hawk-kafka
+    ports:
+      - "9092:9092"
+
+  postgres:
+    image: postgres:15
+    container_name: hawk-postgres
+    environment:
+      POSTGRES_PASSWORD: admin
+    ports:
+      - "5432:5432"
