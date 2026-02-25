@@ -12,3 +12,9 @@ models/*.npy
 
 # Notebook checkpoints
 *.ipynb_checkpoints
+
+models/
+*.pt
+*.pkl
+*.joblib
+*.npy
